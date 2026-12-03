@@ -19,6 +19,7 @@
 - [Walker OOP](walker-oop)
 - [Fireworks](fireworks)
 - [Ball OOP](ball-oop)
+- [Connected Nodes](connected-nodes)
 
 ## Projects
 - [Interactive Scene](interactive-scene)
