@@ -20,6 +20,7 @@
 - [Fireworks](fireworks)
 - [Ball OOP](ball-oop)
 - [Connected Nodes](connected-nodes)
+- [OOP Inheritance](oop-inheritance)
 
 ## Projects
 - [Interactive Scene](interactive-scene)
